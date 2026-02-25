@@ -1,0 +1,35 @@
+
+public class Control {
+
+    public static void main(String[] args) {
+        
+        // Simple For loop
+        for (int x = 0; x < 5; x = x + 1) {
+            System.out.println("This is x: " + x);
+        }
+
+
+        // Simple while loop
+        int i = 0;
+
+        while (i < 5 ) {
+            System.out.println("The value of i in while loop is: "+ i);
+            i++;
+        }
+
+        // Do while loop
+        
+        do { 
+            System.out.println("This will execute at least once.");
+        } while (i<5);
+
+
+        // Nested For loop
+        for (int y = 0; y < 2; y++) {
+            for (int z = 0; z < 2; z++) {
+                System.out.println(y + " + " +  z + "  = " + (y + z));
+            }
+        }
+
+    }
+}
