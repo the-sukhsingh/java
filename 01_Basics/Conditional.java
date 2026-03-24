@@ -62,5 +62,7 @@ public class Conditional {
 x is less than y
 x now equal to y
 x now greater than y
-It is in else if
+It is in else if...
+Value of b is 45
+Option 2 selected
  */

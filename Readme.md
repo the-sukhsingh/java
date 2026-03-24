@@ -27,6 +27,32 @@ This repository contains basic Java programs organized by topic. Each folder cov
 
 ---
 
+## 03_Class
+
+- [Fundamentals.java](03_Class/Fundamentals.java): Class fundamentals, declaring objects, and introducing methods.
+- [ConstructorsDemo.java](03_Class/ConstructorsDemo.java): Constructors, 'this' keyword, and overloading constructors.
+- [RecursionDemo.java](03_Class/RecursionDemo.java): Demonstrates recursion.
+- [NestedInnerDemo.java](03_Class/NestedInnerDemo.java): Nested and inner classes.
+- [InheritanceDemo.java](03_Class/InheritanceDemo.java): Multilevel hierarchy and method overriding.
+- [AbstractDemo.java](03_Class/AbstractDemo.java): Abstract classes and abstract methods.
+
+---
+
+## 04_PackagesInterfaces
+
+- [mypackage/Protection.java](04_PackagesInterfaces/mypackage/Protection.java): Defining a package and demonstrating access protection modifiers.
+- [PackageDemo.java](04_PackagesInterfaces/PackageDemo.java): Importing packages and testing access levels.
+- [InterfaceDemo.java](04_PackagesInterfaces/InterfaceDemo.java): Defining, implementing, applying, and extending interfaces.
+
+---
+
+## 05_ExceptionHandling
+
+- [ExceptionFundamentals.java](05_ExceptionHandling/ExceptionFundamentals.java): Exception fundamentals, uncaught exceptions, and try-catch blocks.
+- [ExceptionTypes.java](05_ExceptionHandling/ExceptionTypes.java): Exploring checked/unchecked exception types and handling multiple catch blocks.
+
+---
+
 ## How to Run
 
 1. Open a terminal in the project directory.

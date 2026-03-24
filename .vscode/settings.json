@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "01_Basics",
+        "02_Arrays",
+        "03_Class",
+        "04_PackagesInterfaces",
+        "05_ExceptionHandling"
+    ]
+}

@@ -33,3 +33,22 @@ public class Control {
 
     }
 }
+
+
+/*
+This is x: 0
+This is x: 1
+This is x: 2
+This is x: 3
+This is x: 4
+The value of i in while loop is: 0
+The value of i in while loop is: 1
+The value of i in while loop is: 2
+The value of i in while loop is: 3
+The value of i in while loop is: 4
+This will execute at least once.
+0 + 0  = 0
+0 + 1  = 1
+1 + 0  = 1
+1 + 1  = 2
+*/
